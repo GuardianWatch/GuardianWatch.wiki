@@ -1,4 +1,4 @@
-### : Intelligent `Childcare Center` Safety `Monitoring` System Using `Multi-Object Tracking` Technology.
+### Intelligent `Childcare Center` Safety `Monitoring` System Using `Multi-Object Tracking` Technology.
 
 > ### A system that analyzes the `daily life` of a child at a `childcare center`.
 > ### You can check the child's activities. <br>
