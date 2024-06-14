@@ -1,10 +1,4 @@
-# 2024 Gachon univ. SW senior_project3 `GuardianWatch`
-## GuardianWatch
-### : Intelligent `Childcare Center` Safety `Monitoring` System
-<div align=center>
-
-### Using `Multi-Object Tracking` Technology.
-</div>
+### : Intelligent `Childcare Center` Safety `Monitoring` System Using `Multi-Object Tracking` Technology.
 
 > ### A system that analyzes the `daily life` of a child at a `childcare center`.
 > ### You can check the child's activities. <br>
