@@ -8,25 +8,20 @@
 >> ### 4. `BEV`(**B**ird**E**ye**V**iew) `Video` - Graphic video of children's activities <sub>**(minimizing personal information)**</sub> <br> 
 >> ### 5. `Notification` - Provide notifications for activities
 
-<details open>
-<summary><b> Members
+<details>
+<summary><b> Members </b>
 
 </b></summary>
-<b> 
 201935085 유인재 <br> 
 202135588 최지우 <br> 
 201033095 김경민 <br> 
 201935011 &nbsp;김관일 
-</b>
 </details>
 
-<div align=center>
 
 <details>
 <summary>
-
-# `수상`
-
+<b> 수상 </b>
 </summary>
 
 ### [은상] [K-디지털 챌린지 : NET 챌린지 캠프 시즌10]
@@ -36,8 +31,7 @@
 
 <details>
 <summary>
-
-# `시연영상`
+<b>시연영상 </b>
 
 </summary>
 
@@ -45,13 +39,9 @@
 
 </details>
 
-</div>
-
 <details>
 <summary>
-
-> ### `소개영상`
-
+<b>소개영상 </b>
 </summary>
 
 |졸업작품 1|졸업작품 2|졸업작품 3|
