@@ -9,16 +9,14 @@
 >> ### 5. `Notification` - Provide notifications for activities
 
 <details open>
-<summary><b>
-
-## `Members`
+<summary><b> Members
 
 </b></summary>
 <b> 
-### 201935085 유인재 <br> 
-### 202135588 최지우 <br> 
-### 201033095 김경민 <br> 
-### 201935011 &nbsp;김관일 
+201935085 유인재 <br> 
+202135588 최지우 <br> 
+201033095 김경민 <br> 
+201935011 &nbsp;김관일 
 </b>
 </details>
 
