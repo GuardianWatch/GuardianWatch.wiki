@@ -51,13 +51,13 @@
 
 </details>
 
-***
+***\
 # - Index
-## 1. Purpose & Necessity[⬇️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#1-purpose--necessity%EF%B8%8F-1)
-## 2. Objective & Output[⬇️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#2-objective--output%EF%B8%8F-1)
-## 3. Result[⬇️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#3-result%EF%B8%8F-1)
-## 4. Expectation[⬇️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#4-expectation%EF%B8%8F-1)
-## 5. Award[⬇️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#5-award%EF%B8%8F-1)
+## 1. Purpose & Necessity[⬇️](https://github.com/GuardianWatch/GuardianWatch/wiki#1-purpose--necessity%EF%B8%8F-1)
+## 2. Objective & Output[⬇️](https://github.com/GuardianWatch/GuardianWatch/wiki#2-objective--output%EF%B8%8F-1)
+## 3. Result[⬇️](https://github.com/GuardianWatch/GuardianWatch/wiki#3-result%EF%B8%8F-1)
+## 4. Expectation[⬇️](https://github.com/GuardianWatch/GuardianWatch/wiki#4-expectation%EF%B8%8F-1)
+## 5. Award[⬇️](https://github.com/GuardianWatch/GuardianWatch/wiki#5-award%EF%B8%8F-1)
 
 <br>
 <br>
@@ -65,7 +65,7 @@
 <details open>
 <summary>
 
-## 1. Purpose & Necessity[⬆️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#--index)
+## 1. Purpose & Necessity[⬆️](https://github.com/GuardianWatch/GuardianWatch/wiki#--index)
 
 </summary>
 
@@ -118,7 +118,7 @@
 <details open>
 <summary>
 
-## 2. Objective & Output[⬆️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#--index)
+## 2. Objective & Output[⬆️](https://github.com/GuardianWatch/GuardianWatch/wiki#--index)
 
 </summary>
 
@@ -175,7 +175,7 @@
 <details open>
 <summary>
 
-## 3. Result[⬆️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#--index)
+## 3. Result[⬆️](https://github.com/GuardianWatch/GuardianWatch/wiki#--index)
 
 </summary>
 
@@ -191,7 +191,7 @@
 <details open>
 <summary>
 
-## 4. Expectation[⬆️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#--index)
+## 4. Expectation[⬆️](https://github.com/GuardianWatch/GuardianWatch/wiki#--index)
 
 </summary>
 
@@ -225,7 +225,7 @@
 <details open>
 <summary>
 
-## 5. Award[⬆️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#--index)
+## 5. Award[⬆️](https://github.com/GuardianWatch/GuardianWatch/wiki#--index)
 
 </summary>
 
