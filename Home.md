@@ -15,7 +15,7 @@
 201935085 유인재 <br> 
 202135588 최지우 <br> 
 201033095 김경민 <br> 
-201935011 &nbsp;김관일 
+201935011 김관일 
 </details>
 
 
@@ -25,7 +25,7 @@
 </summary>
 
 ### [은상] [K-디지털 챌린지 : NET 챌린지 캠프 시즌10]
-![Alt text](assets/image-31.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-31.png)
 
 </details>
 
@@ -46,18 +46,18 @@
 
 |졸업작품 1|졸업작품 2|졸업작품 3|
 |:---:|:---:|:---:|
-|[![시연영상](https://img.youtube.com/vi/cxkx-hbuiXk/0.jpg)](https://www.youtube.com/watch?v=cxkx-hbuiXk)|[![시연영상](https://img.youtube.com/vi/ObZIbi8ztaE/0.jpg)](https://www.youtube.com/watch?v=ObZIbi8ztaE)|[![시연영상](https://img.youtube.com/vi/ObZIbi8ztaE/0.jpg)](https://www.youtube.com/watch?v=ObZIbi8ztaE)|
+|[![시연영상](https://img.youtube.com/vi/cxkx-hbuiXk/0.jpg)](https://www.youtube.com/watch?v=cxkx-hbuiXk)|[![시연영상](https://img.youtube.com/vi/ObZIbi8ztaE/0.jpg)](https://www.youtube.com/watch?v=ObZIbi8ztaE)|[![시연영상](https://img.youtube.com/vi/Sj-XykZ5lV8/0.jpg)](https://www.youtube.com/watch?v=Sj-XykZ5lV8)|
+
 
 </details>
 
 ***
 # - Index
-## 1. Purpose & Necessity[⬇️](https://github.com/sts07142/senior_project?tab=readme-ov-file#1-purpose--necessity%EF%B8%8F-1)
-## 2. Objective & Output[⬇️](https://github.com/sts07142/senior_project?tab=readme-ov-file#2-objective--output%EF%B8%8F-1)
-## 3. Result[⬇️](https://github.com/sts07142/senior_project?tab=readme-ov-file#3-result%EF%B8%8F-1)
-## 4. Expectation[⬇️](https://github.com/sts07142/senior_project?tab=readme-ov-file#4-expectation%EF%B8%8F-1)
-## 5. Marketing Plan[⬇️](https://github.com/sts07142/senior_project?tab=readme-ov-file#5-marketing-plan%EF%B8%8F-1)
-## 6. Award[⬇️](https://github.com/sts07142/senior_project?tab=readme-ov-file#6-award%EF%B8%8F-1)
+## 1. Purpose & Necessity[⬇️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#1-purpose--necessity%EF%B8%8F-1)
+## 2. Objective & Output[⬇️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#2-objective--output%EF%B8%8F-1)
+## 3. Result[⬇️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#3-result%EF%B8%8F-1)
+## 4. Expectation[⬇️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#4-expectation%EF%B8%8F-1)
+## 5. Award[⬇️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#5-award%EF%B8%8F-1)
 
 <br>
 <br>
@@ -65,7 +65,7 @@
 <details open>
 <summary>
 
-## 1. Purpose & Necessity[⬆️](https://github.com/sts07142/senior_project?tab=readme-ov-file#--index)
+## 1. Purpose & Necessity[⬆️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#--index)
 
 </summary>
 
@@ -74,7 +74,7 @@
 
 <div align=center>
 
-![Alt text](assets/image-10.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-10.png)
 
 </div>
 
@@ -83,7 +83,7 @@
 
 <div align=center>
 
-![Alt text](assets/image-11.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-11.png)
 
 </div>
 
@@ -92,7 +92,7 @@
 
 <div align=center>
 
-![Alt text](assets/image-12.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-12.png)
 
 </div>
 
@@ -109,7 +109,7 @@
 
 <div align=center>
 
-![Alt text](assets/image-6.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-6.png)
 </div>
 
 <br>
@@ -118,7 +118,7 @@
 <details open>
 <summary>
 
-## 2. Objective & Output[⬆️](https://github.com/sts07142/senior_project?tab=readme-ov-file#--index)
+## 2. Objective & Output[⬆️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#--index)
 
 </summary>
 
@@ -126,7 +126,7 @@
 ### System Archiecture
 <div align=center>
 
-![Alt text](assets/image-7.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-7.png)
 
 </div>
 
@@ -134,38 +134,38 @@
 ### `Re-ID` problem in M.O.T
 <div align=center>
 
-![Alt text](assets/image-8.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-8.png)
 
 </div>
 
 ## - `Output`
 <div align=center>
 
-![Alt text](assets/image-9.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-9.png)
 
 <hr>
 
-![Alt text](assets/image-13.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-13.png)
 
 <hr>
 
-![Alt text](assets/image-14.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-14.png)
 
 <hr>
 
-![Alt text](assets/image-15.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-15.png)
 
 <hr>
 
-![Alt text](assets/image-16.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-16.png)
 
 <hr>
 
-![Alt text](assets/image-17.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-17.png)
 
 <hr>
 
-![Alt text](assets/image-18.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-18.png)
 
 <hr>
 
@@ -175,23 +175,23 @@
 <details open>
 <summary>
 
-## 3. Result[⬆️](https://github.com/sts07142/senior_project?tab=readme-ov-file#--index)
+## 3. Result[⬆️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#--index)
 
 </summary>
 
 |Sign Up/Login            |Register Child              |Set Main Child            |
 |:-----------------------:|:--------------------------:|:------------------------:|
-|<img src="assets/1.gif"/>|&nbsp;<img src="assets/2.gif"/>&nbsp;&nbsp;   |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/3.gif"/>&nbsp;&nbsp;|
+|<img src="[assets](https://github.com/GuardianWatch/senior_project/blob/main/assets)/1.gif"/>|&nbsp;<img src="[assets](https://github.com/GuardianWatch/senior_project/blob/main/assets)/2.gif"/>&nbsp;&nbsp;   |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="[assets](https://github.com/GuardianWatch/senior_project/blob/main/assets)/3.gif"/>&nbsp;&nbsp;|
 
 |      Notification       |      Amount of Activity    |      Bird Eye View       |
 |:-----------------------:|:--------------------------:|:------------------------:|
-|![Alt text](assets/4.gif)|&nbsp;![Alt text](assets/5.gif)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;![Alt text](assets/6.gif) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
+|![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/4.gif)|&nbsp;![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/5.gif)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/6.gif) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
 
 </details>
 <details open>
 <summary>
 
-## 4. Expectation[⬆️](https://github.com/sts07142/senior_project?tab=readme-ov-file#--index)
+## 4. Expectation[⬆️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#--index)
 
 </summary>
 
@@ -202,9 +202,9 @@
 |||
 |:--------------------------------------:|:----------------------------------------:|
 |Understanding the daily life of my child|Minimization of personal information      |
-|![Alt text](assets/image-23.png)        |![Alt text](assets/image-24.png)          |
+|![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-23.png)        |![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-24.png)          |
 |Understanding the child                 |Trust between parents and childcare center|
-|![Alt text](assets/image-25.png)        |![Alt text](assets/image-26.png)          |
+|![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-25.png)        |![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-26.png)          |
 
 </div>
 
@@ -215,9 +215,9 @@
 |||
 |:------------------------------:|:------------------------------:|
 |Personal Identification         |Re-ID problem                   |
-|![Alt text](assets/image-27.png)|![Alt text](assets/image-28.png)|
+|![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-27.png)|![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-28.png)|
 |Automatic background recognition|Reinforcement Model             |
-|![Alt text](assets/image-29.png)|![Alt text](assets/image-30.png)|
+|![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-29.png)|![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-30.png)|
 
 </div>
 
@@ -225,50 +225,14 @@
 <details open>
 <summary>
 
-## 5. Marketing Plan[⬆️](https://github.com/sts07142/senior_project?tab=readme-ov-file#--index)
-
-</summary>
-
-## - `Market Trend`
-
-d
-
-## - `Market Segmentation`
-
-d
-
-## - `SWOT `
-
-d
-
-## - `Vision & Goals`
-
-d
-
-## - `Customer Solution`
-
-d
-
-## - `Product Strategy`
-
-d
-
-## - `Sales Service Strategy`
-
-d
-
-</details>
-<details open>
-<summary>
-
-## 6. Award[⬆️](https://github.com/sts07142/senior_project?tab=readme-ov-file#--index)
+## 5. Award[⬆️](https://github.com/GuardianWatch/GuardianWatch?tab=readme-ov-file#--index)
 
 </summary>
 
 <div align=center>
 
 ### [은상] [K-디지털 챌린지 : NET 챌린지 캠프 시즌10]
-![Alt text](assets/image-31.png)
+![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/image-31.png)
 
 </div>
 
