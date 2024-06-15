@@ -181,7 +181,7 @@
 
 |Sign Up/Login            |Register Child              |Set Main Child            |
 |:-----------------------:|:--------------------------:|:------------------------:|
-|<img src="[assets](https://github.com/GuardianWatch/senior_project/blob/main/assets)/1.gif"/>|&nbsp;<img src="[assets](https://github.com/GuardianWatch/senior_project/blob/main/assets)/2.gif"/>&nbsp;&nbsp;   |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="[assets](https://github.com/GuardianWatch/senior_project/blob/main/assets)/3.gif"/>&nbsp;&nbsp;|
+|![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/1.gif)|&nbsp;![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/2.gif)&nbsp;&nbsp;   |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Alt text](https://github.com/GuardianWatch/senior_project/blob/main/assets/3.gif)&nbsp;&nbsp;|
 
 |      Notification       |      Amount of Activity    |      Bird Eye View       |
 |:-----------------------:|:--------------------------:|:------------------------:|
