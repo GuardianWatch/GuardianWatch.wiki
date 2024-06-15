@@ -51,7 +51,7 @@
 
 </details>
 
-***\
+***
 # - Index
 ## 1. Purpose & Necessity[⬇️](https://github.com/GuardianWatch/GuardianWatch/wiki#1-purpose--necessity%EF%B8%8F-1)
 ## 2. Objective & Output[⬇️](https://github.com/GuardianWatch/GuardianWatch/wiki#2-objective--output%EF%B8%8F-1)
